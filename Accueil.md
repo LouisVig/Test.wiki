@@ -1,6 +1,3 @@
-# Accueil
-
-
 # Titre 1
 ....
 
