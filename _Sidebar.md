@@ -1,4 +1,4 @@
-Accueil
-Rubrique A
-Rubrique B
-Rubrique C
+* Accueil
+* Rubrique A
+* Rubrique B
+* Rubrique C
